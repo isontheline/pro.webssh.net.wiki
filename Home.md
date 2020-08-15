@@ -10,5 +10,6 @@
 https://www.apple.com/legal/internet-services/itunes/testflight/sren/terms.html
 
 ## I want to be an External Tester!
-Right, it's here : https://testflight.apple.com/join/QSrBK59z
+OK, please stay calm, it's here : https://testflight.apple.com/join/QSrBK59z
+
 Good luck!
