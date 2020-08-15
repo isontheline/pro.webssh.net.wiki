@@ -1,4 +1,4 @@
-# Become an External Tester
+# Becoming an External Tester
 ## Read this before getting any "surprises"
 * Crash logs and statistical information related to your use of WebSSH Pro Beta App will automatically be provided to Apple and WebSSH Team as part of TestFlight.
 * You may submit suggestions and ideas to WebSSH Team.
